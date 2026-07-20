@@ -60,6 +60,15 @@ export function Contact() {
         }, 3000);
     };
 
+    // Function to handle WhatsApp click
+    const handleWhatsAppClick = (phoneNumber: string) => {
+        // Remove any non-numeric characters from the phone number
+        const cleanNumber = phoneNumber.replace(/\D/g, '');
+        // Format for WhatsApp API (international format without +)
+        const whatsappUrl = `https://wa.me/${cleanNumber}`;
+        window.open(whatsappUrl, '_blank');
+    };
+
     return (
         <main className="min-h-screen font-sans text-slate-800 bg-white">
 
@@ -103,10 +112,20 @@ export function Contact() {
                             <div className="space-y-6 mb-12">
                                 {contactInfo.map((info) => {
                                     const Icon = info.icon;
+                                    // Check if this is WhatsApp contact
+                                    const isWhatsApp = info.title.toLowerCase().includes('whatsapp');
+                                    
                                     return (
                                         <div
                                             key={info.title}
-                                            className="flex gap-5 p-6 bg-white border border-slate-100 rounded-3xl shadow-lg shadow-slate-200/50 hover:shadow-sky-200/50 hover:-translate-y-1 transition-all duration-300"
+                                            className={`flex gap-5 p-6 bg-white border border-slate-100 rounded-3xl shadow-lg shadow-slate-200/50 hover:shadow-sky-200/50 hover:-translate-y-1 transition-all duration-300 ${
+                                                isWhatsApp ? 'cursor-pointer' : ''
+                                            }`}
+                                            onClick={() => {
+                                                if (isWhatsApp && info.value) {
+                                                    handleWhatsAppClick(info.value);
+                                                }
+                                            }}
                                         >
                                             <div className="flex-shrink-0">
                                                 <div className="flex items-center justify-center h-14 w-14 rounded-2xl bg-sky-50 text-blue-600">
@@ -117,9 +136,22 @@ export function Contact() {
                                                 <h3 className="text-lg font-bold text-slate-900 mb-1">
                                                     {info.title}
                                                 </h3>
-                                                <p className="text-blue-600 font-bold text-lg mb-1">
-                                                    {info.value}
-                                                </p>
+                                                {isWhatsApp ? (
+                                                    <a
+                                                        href="#"
+                                                        onClick={(e) => {
+                                                            e.stopPropagation();
+                                                            handleWhatsAppClick(info.value);
+                                                        }}
+                                                        className="text-blue-600 font-bold text-lg mb-1 hover:text-blue-700 hover:underline"
+                                                    >
+                                                        {info.value}
+                                                    </a>
+                                                ) : (
+                                                    <p className="text-blue-600 font-bold text-lg mb-1">
+                                                        {info.value}
+                                                    </p>
+                                                )}
                                                 <p className="text-slate-500 text-sm">{info.detail}</p>
                                             </div>
                                         </div>
