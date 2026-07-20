@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: "/Tourism-website",
+  base: "/",
 
   build: {
     cssMinify: true,
