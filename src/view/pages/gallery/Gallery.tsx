@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { galleryItems } from "../../../GlobalData.ts";
+import { Seo } from "../../common/seo/Seo.tsx";
 
 export function Gallery() {
     const [selectedImage, setSelectedImage] = useState<number | null>(null);
@@ -60,6 +61,12 @@ export function Gallery() {
 
     return (
         <main className="min-h-screen font-sans text-slate-800 bg-white">
+            <Seo
+                title="Sri Lanka Travel Gallery | Ceylon Visit Tours"
+                description="Explore photos of Sri Lanka destinations, beaches, wildlife, heritage sites and cultural experiences from Ceylon Visit Tours."
+                path="/gallery"
+            />
+
             {/* Header / Hero Section */}
             <section
                 className="relative h-[100vh] flex items-center justify-center bg-cover bg-center bg-fixed mb-12"

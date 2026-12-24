@@ -1,10 +1,10 @@
-import { Link } from "react-router-dom";
 import {
-    Phone,
     Mail,
     MapPin,
+    Phone,
 } from "lucide-react";
-import {socialLinks} from "../../../GlobalData.ts";
+import { Link } from "react-router-dom";
+import { socialLinks } from "../../../GlobalData.ts";
 
 // TikTok SVG Logo Component
 export function TiktokIcon() {
@@ -71,7 +71,7 @@ export function Footer() {
                         <nav>
                             <ul className="flex flex-row flex-wrap justify-center gap-6 lg:flex-col lg:gap-3">
                                 {[
-                                    { to: "/", label: "Home" },
+                                    { to: "/home", label: "Home" },
                                     // { to: "/packages", label: "Packages" },
                                     { to: "/reels", label: "Shorts" },
                                     { to: "/contact", label: "Contact" }
@@ -99,7 +99,7 @@ export function Footer() {
                         */}
                         <div className="flex flex-row flex-wrap justify-center gap-6 lg:flex-col lg:gap-4">
                             {[
-                                { icon: Phone, text: "+94 76 431 0628", href: "tel:+94764310628" },
+                                { icon: Phone, text: "+94 76 140 0628", href: "tel:+94761400628" },
                                 { icon: Mail, text: "ceylonvisittours@gmail.com", href: "mailto:ceylonvisittours@gmail.com" },
                                 { icon: MapPin, text: "No 84/2, Havelock Rd, Galle, Sri lanka", href: "https://maps.google.com/?q=No+84/2,+Havelock+Rd,+Galle+80000" }
                             ].map((item, idx) => (

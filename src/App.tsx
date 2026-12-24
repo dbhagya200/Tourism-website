@@ -1,8 +1,8 @@
-import { useEffect, useState } from "react";
-import { HashRouter, Route, Routes, useLocation } from "react-router-dom";
-import { Loading } from "./view/common/loadingPage/Loading.tsx";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import { useEffect, useState } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { Loading } from "./view/common/loadingPage/Loading.tsx";
 
 import { DefaultLayout } from "./view/common/defaultLayout/DefaultLayout";
 
@@ -53,9 +53,9 @@ function App() {
     }
 
     return (
-        <HashRouter>
+        <BrowserRouter>
             <AppRoutes />
-        </HashRouter>
+        </BrowserRouter>
     );
 }
 

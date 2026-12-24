@@ -1,6 +1,7 @@
+import { ChevronDown, Send } from "lucide-react";
 import { useState } from "react";
 import { contactInfo, socialLinks } from "../../../GlobalData.ts";
-import { Send, ChevronDown } from "lucide-react";
+import { Seo } from "../../common/seo/Seo.tsx";
 
 export function Contact() {
     const [formData, setFormData] = useState({
@@ -62,6 +63,11 @@ export function Contact() {
 
     return (
         <main className="min-h-screen font-sans text-slate-800 bg-white">
+            <Seo
+                title="Contact Ceylon Visit Tours | Plan Your Sri Lanka Trip"
+                description="Contact Ceylon Visit Tours in Galle to plan tailor-made Sri Lanka holidays, private tours and transport services."
+                path="/contact"
+            />
 
             {/* Header / Hero Section */}
             <section
@@ -117,9 +123,9 @@ export function Contact() {
                                                 <h3 className="text-lg font-bold text-slate-900 mb-1">
                                                     {info.title}
                                                 </h3>
-                                                <p className="text-blue-600 font-bold text-lg mb-1">
+                                                <a className="text-blue-600 font-bold text-lg mb-1 block" href={info.href}>
                                                     {info.value}
-                                                </p>
+                                                </a>
                                                 <p className="text-slate-500 text-sm">{info.detail}</p>
                                             </div>
                                         </div>
@@ -131,7 +137,7 @@ export function Contact() {
                             <div>
                                 <h3 className="font-bold text-slate-900 mb-6 text-lg">Follow Our Journey</h3>
 
-                                <div className="flex gap-4 flex-wrap justify-center lg:justify-start w-1/2">
+                                <div className="flex gap-4 flex-wrap justify-center lg:justify-start w-full lg:w-1/2">
                                     {socialLinks.map((social) => {
                                         const Icon = social.icon;
                                         return (

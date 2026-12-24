@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 
 export function Navbar() {
@@ -16,12 +16,13 @@ export function Navbar() {
     }, []);
 
     const navLinks = [
-        { path: "/", label: "Home" },
+        { path: "/home", label: "Home" },
         // { path: "/packages", label: "Packages" },
         { path: "/reels", label: "TravelReels" },
         { path: "/reviews", label: "Reviews" },
         { path: "/gallery", label: "Gallery" },
         { path: "/contact", label: "Contact" },
+        // { path: "/destinations", label: "Destinations" },
     ];
 
     const isActive = (path: string) => location.pathname === path;
@@ -37,8 +38,8 @@ export function Navbar() {
             <nav className="max-w-7xl mx-auto flex justify-between items-center">
                 {/* Logo */}
                 <Link
-                    to="/"
-                    className={`text-xl md:text-2xl font-black tracking-tight transition-colors duration-300 ${
+                    to="/home"
+                    className={`text-sm sm:text-xl md:text-2xl font-black tracking-tight leading-tight max-w-[220px] sm:max-w-none transition-colors duration-300 ${
                         isScrolled ? "text-blue-600" : "text-white"
                     } hover:text-sky-400`}
                 >

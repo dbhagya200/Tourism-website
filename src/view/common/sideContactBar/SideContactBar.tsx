@@ -1,17 +1,17 @@
-import { useState, useEffect } from 'react';
-import {
-    FaWhatsapp,
-    FaFacebookF,
-    FaInstagram,
-    FaTiktok,
-    FaYoutube,
-    FaTripadvisor,
-    FaTelegram,
-} from 'react-icons/fa';
-import { MdClose } from 'react-icons/md';
 import {
     Mail, Phone
 } from "lucide-react";
+import { useEffect, useState } from 'react';
+import {
+    FaFacebookF,
+    FaInstagram,
+    FaTelegram,
+    FaTiktok,
+    FaTripadvisor,
+    FaWhatsapp,
+    FaYoutube,
+} from 'react-icons/fa';
+import { MdClose } from 'react-icons/md';
 
 const SideContactBar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -57,10 +57,10 @@ const SideContactBar = () => {
         {
             id: 'whatsapp',
             icon: <FaWhatsapp size={isMobile ? 20 : 22} />,
-            href: 'https://wa.me/94764310628',
+            href: 'https://wa.me/94761400628',
             color: '#25D366',
             label: 'WhatsApp',
-            value: '+94 76 431 0628'
+            value: '+94 76 140 0628'
         },
         {
             id: 'email',
@@ -113,7 +113,7 @@ const SideContactBar = () => {
         {
             id: 'telegram',
             icon: <FaTelegram size={isMobile ? 20 : 22} />,
-            href: 'https://t.me/ceylonvisittourssrilanka',
+            href: 'https://t.me/ceylonvisittours',
             color: '#26A5E4',
             label: 'Telegram',
             value: '@ceylonvisittours'

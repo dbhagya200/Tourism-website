@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <script>
+      const path = window.location.pathname.replace(/^\/+/, "");
+      const target = "/?route=" + encodeURIComponent(path) + window.location.search + window.location.hash;
+      window.location.replace(target);
+    </script>
+  </body>
+</html>

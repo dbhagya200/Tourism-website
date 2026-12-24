@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import { Star, ExternalLink, CheckCircle, Calendar, User, MessageCircle, Search } from "lucide-react";
 import { Link } from "react-router-dom";
-import { allReviews } from "../../../GlobalData.ts"; // Import from GlobalData
+import { allReviews } from "../../../GlobalData.ts";
+import { Seo } from "../../common/seo/Seo.tsx";
 
 export function Reviews() {
     const TRIPADVISOR_URL = "https://www.tripadvisor.co.uk/Attraction_Review-g297896-d27698089-Reviews-Ceylon_Visit_Tours_Sri_Lanka-Galle_Galle_District_Southern_Province.html";
@@ -68,6 +69,12 @@ export function Reviews() {
 
     return (
         <main className="min-h-screen font-sans text-slate-800 bg-white">
+            <Seo
+                title="Guest Reviews for Ceylon Visit Tours Sri Lanka"
+                description="Read verified guest reviews and experiences for Ceylon Visit Tours, a local Sri Lanka travel agency based in Galle."
+                path="/reviews"
+            />
+
             {/* Header Section */}
             <section
                 className="relative h-[100vh] flex items-center justify-center bg-cover bg-center bg-fixed"

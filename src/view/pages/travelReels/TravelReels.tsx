@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Play, MapPin, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { reels } from "../../../GlobalData.ts";
+import { Seo } from "../../common/seo/Seo.tsx";
 
 export function TravelReels() {
     const [selectedReel, setSelectedReel] = useState<number | null>(null);
@@ -13,6 +14,11 @@ export function TravelReels() {
     return (
         // THEME: Light background for the main content
         <main className="min-h-screen font-sans text-slate-800 bg-white">
+            <Seo
+                title="Sri Lanka Travel Shorts & Videos | Ceylon Visit Tours"
+                description="Watch Sri Lanka travel shorts featuring Ella, Mirissa, Yala, Galle, tea plantations and local experiences by Ceylon Visit Tours."
+                path="/reels"
+            />
 
             {/* Header / Hero Section with Background Image */}
             <section

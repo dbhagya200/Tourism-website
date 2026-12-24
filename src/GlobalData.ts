@@ -1,12 +1,14 @@
 import {
-    Mail, MapPin, Facebook,
-    Instagram, MessageCircle,
-    Youtube,
-    Send
+    Facebook,
+    Instagram,
+    Mail, MapPin,
+    MessageCircle,
+    Send,
+    Youtube
 } from "lucide-react";
-import {TiktokIcon} from "./view/common/footer/Footer.tsx";
-import {GoogleIcon} from "./view/common/icons/GoogleIcon.tsx";
-import {FaTripadvisor, FaWeixin, FaWhatsapp} from "react-icons/fa";
+import { FaTripadvisor, FaWeixin, FaWhatsapp } from "react-icons/fa";
+import { TiktokIcon } from "./view/common/footer/Footer.tsx";
+import { GoogleIcon } from "./view/common/icons/GoogleIcon.tsx";
 
 // Get all images from the folder
 const imageModules = import.meta.glob('../public/cv-I/*.{jpg,jpeg,png,webp}', {
@@ -578,8 +580,9 @@ export const contactInfo = [
     {
         icon: MessageCircle,
         title: "WhatsApp",
-        value: "+94 76 431 0628",
+        value: "+94 76 140 0628",
         detail: "Available 24/7",
+        href: 'https://wa.me/94761400628',
     },
     {
         icon: Mail,
@@ -646,7 +649,7 @@ export const socialLinks = [
     },
     {
         icon: FaWhatsapp,
-        href: "https://wa.me/message/RUNTC5D42W2QI1",
+        href: "https://wa.me/94761400628",
         label: "WhatsApp",
         bgColor: "bg-[#1DA851]",
         hoverBg: "hover:bg-[#25D366]",
@@ -662,7 +665,7 @@ export const socialLinks = [
     },
     {
         icon: Send,
-        href: "https://t.me/ceylonvisittourssrilanka",
+        href: "https://t.me/ceylonvisittours",
         label: "Telegram",
         bgColor: "bg-[#0077B8]",
         hoverBg: "hover:bg-[#0088CC]",
@@ -674,4 +677,341 @@ export const socialLinks = [
     //   href: "https://linkedin.com",
     //   color: "hover:bg-blue-700",
     // },
+];
+
+// Highland Destinations Page Data
+export interface DestinationItem {
+    id: string;
+    title: string;
+    subtitle: string;
+    category: string;
+    duration: string;
+    bestTime: string;
+    elevation: string;
+    description: string;
+    highlights: string[];
+    images: string[];
+}
+
+export const destinations: DestinationItem[] = [
+    {
+    id: "nine-arch",
+    title: "Nine Arch Bridge",
+    subtitle: "The Iconic Bridge in the Sky",
+    category: "Heritage & Views",
+    duration: "2 - 3 Hours",
+    bestTime: "06:30 AM & 09:30 AM",
+    elevation: "945m Above Sea Level",
+    description: "Constructed entirely of brick, rock, and cement without a single piece of steel, this colonial-era railway viaduct stands majestically amidst dense emerald tea estates in Demodara.",
+    highlights: [
+      "Watch iconic highland trains curve across 9 arches",
+      "Scenic walk through lush green tea plantations",
+      "Panoramic sunrise ridge viewpoints",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1586613835341-78c143aef52c?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=800&q=80",
+    ],
+  },
+  {
+    id: "little-adams-peak",
+    title: "Little Adam's Peak",
+    subtitle: "Golden Sunrise Ridge Hike",
+    category: "Hiking & Nature",
+    duration: "1.5 - 2 Hours",
+    bestTime: "05:30 AM (Sunrise)",
+    elevation: "1,141m Above Sea Level",
+    description: "Named after its sacred bigger brother, Little Adam's Peak offers an accessible yet rewarding ridge walk through rolling tea gardens with 360-degree views of Ella Gap.",
+    highlights: [
+      "Beginner-friendly trail lined with Ceylon tea bushes",
+      "Unrivaled panoramic views across Ella Gap",
+      "Direct access to Flying Ravana Park",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    ],
+  },
+  {
+    id: "calypso-train",
+    title: "Calypso Train Ride",
+    subtitle: "Musical Open-Air Highland Journey",
+    category: "Culture & Scenic Rail",
+    duration: "2 Hours",
+    bestTime: "Morning & Afternoon",
+    elevation: "1,041m Highland Track",
+    description: "Step aboard Sri Lanka's joyful heritage tourist train featuring open-air observation decks, live acoustic Calypso bands, and vintage teak carriages.",
+    highlights: [
+      "Live acoustic Calypso music onboard",
+      "360-degree open viewing decks",
+      "Crosses Nine Arch Bridge & Demodara Loop",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80",
+    ],
+  },
+  {
+    id: "ravana-falls",
+    title: "Ravana Falls",
+    subtitle: "Cascading Waters & Adventure",
+    category: "Waterfalls & Adventure",
+    duration: "2 - 3 Hours",
+    bestTime: "08:30 AM - 04:00 PM",
+    elevation: "25m Tiered Cascade",
+    description: "Steeped in the legend of King Ravana, this dramatic waterfall plunges down rocky cliffs surrounded by lush forest and beautiful natural scenery.",
+    highlights: [
+      "Explore the beautiful waterfall",
+      "Enjoy scenic mountain surroundings",
+      "Discover local folklore linked to King Ravana",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80",
+    ],
+  },
+  {
+    id: "spice-garden",
+    title: "Ella Spice Garden & Cooking",
+    subtitle: "Aromatic Herbs & Clay-Pot Art",
+    category: "Culinary & Wellness",
+    duration: "2.5 - 3 Hours",
+    bestTime: "10:30 AM & 04:30 PM",
+    elevation: "1,020m Tropical Garden",
+    description: "Walk through a fragrant organic sanctuary of true Ceylon cinnamon, cardamom, and cloves before mastering authentic Sri Lankan rice and curry in clay pots.",
+    highlights: [
+      "Guided sensory tour of organic Ceylon spices",
+      "Hands-on clay-pot cooking class",
+      "Enjoy an authentic Sri Lankan curry meal",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=800&q=80",
+    ],
+  },
+  {
+    id: "ella-rock",
+    title: "Ella Rock",
+    subtitle: "The Ultimate Highland Hiking Adventure",
+    category: "Hiking & Nature",
+    duration: "3 - 4 Hours",
+    bestTime: "05:30 AM - 09:00 AM",
+    elevation: "1,041m Above Sea Level",
+    description: "Ella Rock is one of Sri Lanka's most rewarding hiking destinations. The trail passes through railway tracks, eucalyptus forests and scenic tea plantations before reaching a spectacular summit overlooking Ella Gap.",
+    highlights: [
+      "Panoramic views of Ella Gap",
+      "Adventure hike through forests and tea plantations",
+      "Beautiful sunrise mountain photography",
+    ],
+    images: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ella_Rock_Sri_Lanka.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ella_Rock%2C_Sri_Lanka.jpg",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "diyaluma-falls",
+    title: "Diyaluma Falls",
+    subtitle: "Sri Lanka's Spectacular Natural Waterfall",
+    category: "Waterfalls & Adventure",
+    duration: "3 - 5 Hours",
+    bestTime: "08:00 AM - 02:00 PM",
+    elevation: "Approx. 220m Waterfall Height",
+    description: "Located near Koslanda, Diyaluma Falls is one of Sri Lanka's tallest waterfalls. Its dramatic cascading water, natural rock pools and breathtaking upper-level scenery make it a memorable destination.",
+    highlights: [
+      "Explore spectacular upper waterfall views",
+      "Discover natural rock pools",
+      "Enjoy dramatic waterfall photography",
+    ],
+    images: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Diyaluma_falls.jpg",
+      "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "ravana-cave",
+    title: "Ravana Cave",
+    subtitle: "Explore Sri Lanka's Legendary Cave",
+    category: "History & Heritage",
+    duration: "1 - 2 Hours",
+    bestTime: "08:00 AM - 11:00 AM",
+    elevation: "Mountain Cave Location",
+    description: "Ravana Cave is a historic cave situated near Ella and associated with the legendary King Ravana. Visitors can explore the cave entrance and surrounding steps while discovering fascinating local folklore.",
+    highlights: [
+      "Explore a historic natural mountain cave",
+      "Discover legends surrounding King Ravana",
+      "Enjoy scenic surrounding landscapes",
+    ],
+    images: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ravana_Cave_Ella_Sri_Lanka.jpg",
+      "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "demodara-loop",
+    title: "Demodara Railway Loop",
+    subtitle: "An Extraordinary Railway Engineering Marvel",
+    category: "Railway & Heritage",
+    duration: "1 - 2 Hours",
+    bestTime: "Morning & Afternoon",
+    elevation: "Highland Railway Region",
+    description: "The Demodara Railway Loop is a remarkable engineering feature where the railway line curves around a mountain and passes beneath Demodara Railway Station.",
+    highlights: [
+      "Discover the famous spiral railway route",
+      "Visit historic Demodara Railway Station",
+      "Explore unique railway engineering",
+    ],
+    images: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Demodara_Loop.jpg",
+      "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "liptons-seat",
+    title: "Lipton's Seat",
+    subtitle: "The Legendary Tea Country Viewpoint",
+    category: "Tea Plantations & Viewpoints",
+    duration: "2 - 3 Hours",
+    bestTime: "06:00 AM - 09:00 AM",
+    elevation: "1,970m Above Sea Level",
+    description: "Located near Haputale, Lipton's Seat is a spectacular panoramic viewpoint associated with tea pioneer Sir Thomas Lipton. Surrounded by endless green tea plantations, the viewpoint offers incredible views across several regions of Sri Lanka.",
+    highlights: [
+      "Panoramic views across the tea country",
+      "Explore historic Dambatenne tea estate surroundings",
+      "Experience an unforgettable sunrise",
+    ],
+    images: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lipton-seat_Sri_Lanka.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lipton%27s_Seat.jpg",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "nildiya-pokuna",
+    title: "Nildiya Pokuna",
+    subtitle: "The Mysterious Underground Blue Water Pond",
+    category: "Adventure & Exploration",
+    duration: "2 - 3 Hours",
+    bestTime: "Morning with a Qualified Guide",
+    elevation: "Underground Cave Location",
+    description: "Nildiya Pokuna is an underground water pool associated with local folklore and cave exploration near Ella. Its mysterious blue water and underground environment attract adventure seekers. Visiting requires suitable equipment and an experienced local guide.",
+    highlights: [
+      "Discover an underground water pool",
+      "Experience guided cave exploration",
+      "Explore fascinating local legends",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "kurullangala",
+    title: "Kurullangala Bird Rock",
+    subtitle: "Ancient Rock Art Above the Mountains",
+    category: "History & Adventure",
+    duration: "3 - 4 Hours",
+    bestTime: "Early Morning",
+    elevation: "Rock Mountain Viewpoint",
+    description: "Kurullangala is a fascinating archaeological and adventure destination near Ella, known for ancient rock paintings and unusual rock formations. The challenging hike rewards visitors with impressive views and a glimpse into Sri Lanka's prehistoric heritage.",
+    highlights: [
+      "Discover ancient rock paintings",
+      "Explore impressive mountain formations",
+      "Enjoy an adventurous guided hiking experience",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "walasbedda-viewpoint",
+    title: "Walasbedda Viewpoint",
+    subtitle: "A Hidden View of the Demodara Landscape",
+    category: "Nature & Photography",
+    duration: "1 - 2 Hours",
+    bestTime: "Early Morning",
+    elevation: "Mountain Viewpoint",
+    description: "Walasbedda Viewpoint near Demodara offers a scenic countryside experience with mountain landscapes and railway surroundings. It is an attractive destination for visitors interested in photography and peaceful nature experiences.",
+    highlights: [
+      "Explore a mountain viewpoint",
+      "Capture scenic countryside photographs",
+      "Enjoy peaceful natural surroundings",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "dowa-rock-temple",
+    title: "Dowa Rock Temple",
+    subtitle: "Ancient Buddhist Heritage Carved in Stone",
+    category: "Culture & Heritage",
+    duration: "1 - 2 Hours",
+    bestTime: "08:00 AM - 11:00 AM",
+    elevation: "Bandarawela Region",
+    description: "Dowa Rock Temple is a historic Buddhist temple located along the Bandarawela-Badulla road. It is famous for its unfinished standing Buddha image carved into a massive rock face, together with ancient religious artwork and traditional temple architecture.",
+    highlights: [
+      "See the famous rock-carved Buddha statue",
+      "Explore historic Buddhist murals",
+      "Experience Sri Lankan cultural heritage",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "kithal-ella-falls",
+    title: "Kithal Ella Waterfall",
+    subtitle: "A Peaceful Waterfall Near Ella",
+    category: "Waterfalls & Nature",
+    duration: "1 - 2 Hours",
+    bestTime: "08:00 AM - 11:00 AM",
+    elevation: "Natural Waterfall",
+    description: "Kithal Ella is a scenic waterfall near the Ella area. Surrounded by lush greenery and natural rock formations, it offers visitors a quieter nature experience away from the busiest tourist viewpoints.",
+    highlights: [
+      "Discover a natural waterfall",
+      "Enjoy peaceful forest surroundings",
+      "Capture scenic nature photographs",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
+  {
+    id: "halpewatte-tea-factory",
+    title: "Halpewatte Tea Factory",
+    subtitle: "Discover the Art of Authentic Ceylon Tea",
+    category: "Culture & Culinary",
+    duration: "1.5 - 2 Hours",
+    bestTime: "09:00 AM - 03:00 PM",
+    elevation: "Ella Highland Tea Country",
+    description: "Halpewatte Tea Factory is a popular tea tourism destination near Ella. Visitors can discover traditional tea manufacturing processes, learn about different grades of Ceylon tea and enjoy freshly prepared tea while overlooking the surrounding plantations.",
+    highlights: [
+      "Learn about traditional Ceylon tea production",
+      "Discover tea processing and grading techniques",
+      "Taste freshly prepared Sri Lankan tea",
+    ],
+    images: [
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1563911892437-1feda0179e1b?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1200&q=85",
+    ],
+  },
 ];
