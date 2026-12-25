@@ -126,9 +126,16 @@ export function Footer() {
                     <p>
                         © 2026 Ceylon Visit Tours-Sri Lanka.
                     </p>
-                    <div className="flex gap-6">
-                        <Link to="#" className="hover:text-sky-400 transition-colors">Privacy</Link>
-                        <Link to="#" className="hover:text-sky-400 transition-colors">Terms</Link>
+                    <div className="flex flex-wrap justify-center gap-6">
+                        <Link to="/privacy-policy" className="hover:text-sky-400 transition-colors">
+                            Privacy Policy
+                        </Link>
+                        <Link to="/refund-policy" className="hover:text-sky-400 transition-colors">
+                            Refund &amp; Cancellation
+                        </Link>
+                        <Link to="/terms-conditions" className="hover:text-sky-400 transition-colors">
+                            Terms &amp; Conditions
+                        </Link>
                     </div>
                 </div>
             </div>

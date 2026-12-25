@@ -5,6 +5,9 @@ import { Gallery } from "../../pages/gallery/Gallery.tsx";
 import { Home } from "../../pages/home/Home.tsx";
 import { Reviews } from "../../pages/reviews/Reviews.tsx";
 import { TravelReels } from "../../pages/travelReels/TravelReels.tsx";
+import { PrivacyPolicy } from "../../pages/legal/PrivacyPolicy.tsx";
+import { RefundPolicy } from "../../pages/legal/RefundPolicy.tsx";
+import { TermsConditions } from "../../pages/legal/TermsConditions.tsx";
 
 export function Main() {
 
@@ -20,6 +23,9 @@ export function Main() {
                 <Route path="contact" element={<Contact />} />
                 <Route path="destinations" element={<DestinationExplorer />} />
                 {/*<Route path="book" element={<Book />} />*/}
+                <Route path="privacy-policy" element={<PrivacyPolicy />} />
+                <Route path="refund-policy" element={<RefundPolicy />} />
+                <Route path="terms-conditions" element={<TermsConditions />} />
             </Routes>
 
         </main>
